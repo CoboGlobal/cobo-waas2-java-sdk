@@ -13,13 +13,16 @@ package com.cobo.waas2.model;
 
 import com.cobo.waas2.model.PaymentBulkSendItemStatus;
 import com.cobo.waas2.model.PaymentBulkSendItemValidationStatus;
+import com.cobo.waas2.model.PaymentTransaction;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
+import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.List;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
@@ -115,6 +118,14 @@ public class PaymentBulkSendItemEventTest {
     @Test
     public void failedReasonTest() {
         // TODO: test failedReason
+    }
+
+    /**
+     * Test the property 'transactions'
+     */
+    @Test
+    public void transactionsTest() {
+        // TODO: test transactions
     }
 
     /**

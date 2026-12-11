@@ -16,6 +16,7 @@
 |**status** | **PaymentBulkSendItemStatus** |  |  |
 |**validationStatus** | **PaymentBulkSendItemValidationStatus** |  |  |
 |**failedReason** | **String** | The reason why the bulk send item failed. |  [optional] |
+|**transactions** | [**List&lt;PaymentTransaction&gt;**](PaymentTransaction.md) | An array of transactions associated with this bulk send item. |  [optional] |
 
 
 

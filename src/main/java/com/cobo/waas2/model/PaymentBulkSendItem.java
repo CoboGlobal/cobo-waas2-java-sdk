@@ -14,13 +14,16 @@ package com.cobo.waas2.model;
 import java.util.Objects;
 import com.cobo.waas2.model.PaymentBulkSendItemStatus;
 import com.cobo.waas2.model.PaymentBulkSendItemValidationStatus;
+import com.cobo.waas2.model.PaymentTransaction;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
+import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.List;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -89,6 +92,10 @@ public class PaymentBulkSendItem {
   public static final String SERIALIZED_NAME_FAILED_REASON = "failed_reason";
   @SerializedName(SERIALIZED_NAME_FAILED_REASON)
   private String failedReason;
+
+  public static final String SERIALIZED_NAME_TRANSACTIONS = "transactions";
+  @SerializedName(SERIALIZED_NAME_TRANSACTIONS)
+  private List<PaymentTransaction> transactions = new ArrayList<>();
 
   public PaymentBulkSendItem() {
   }
@@ -263,6 +270,33 @@ public class PaymentBulkSendItem {
     this.failedReason = failedReason;
   }
 
+
+  public PaymentBulkSendItem transactions(List<PaymentTransaction> transactions) {
+    this.transactions = transactions;
+    return this;
+  }
+
+  public PaymentBulkSendItem addTransactionsItem(PaymentTransaction transactionsItem) {
+    if (this.transactions == null) {
+      this.transactions = new ArrayList<>();
+    }
+    this.transactions.add(transactionsItem);
+    return this;
+  }
+
+   /**
+   * An array of transactions associated with this bulk send item.
+   * @return transactions
+  **/
+  @javax.annotation.Nullable
+  public List<PaymentTransaction> getTransactions() {
+    return transactions;
+  }
+
+  public void setTransactions(List<PaymentTransaction> transactions) {
+    this.transactions = transactions;
+  }
+
   /**
    * A container for additional, undeclared properties.
    * This is a holder for any undeclared properties as specified with
@@ -326,13 +360,14 @@ public class PaymentBulkSendItem {
         Objects.equals(this.txHash, paymentBulkSendItem.txHash) &&
         Objects.equals(this.status, paymentBulkSendItem.status) &&
         Objects.equals(this.validationStatus, paymentBulkSendItem.validationStatus) &&
-        Objects.equals(this.failedReason, paymentBulkSendItem.failedReason)&&
+        Objects.equals(this.failedReason, paymentBulkSendItem.failedReason) &&
+        Objects.equals(this.transactions, paymentBulkSendItem.transactions)&&
         Objects.equals(this.additionalProperties, paymentBulkSendItem.additionalProperties);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(bulkSendItemId, tokenId, receivingAddress, amount, description, txHash, status, validationStatus, failedReason, additionalProperties);
+    return Objects.hash(bulkSendItemId, tokenId, receivingAddress, amount, description, txHash, status, validationStatus, failedReason, transactions, additionalProperties);
   }
 
   @Override
@@ -348,6 +383,7 @@ public class PaymentBulkSendItem {
     sb.append("    status: ").append(toIndentedString(status)).append("\n");
     sb.append("    validationStatus: ").append(toIndentedString(validationStatus)).append("\n");
     sb.append("    failedReason: ").append(toIndentedString(failedReason)).append("\n");
+    sb.append("    transactions: ").append(toIndentedString(transactions)).append("\n");
     sb.append("    additionalProperties: ").append(toIndentedString(additionalProperties)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -380,6 +416,7 @@ public class PaymentBulkSendItem {
     openapiFields.add("status");
     openapiFields.add("validation_status");
     openapiFields.add("failed_reason");
+    openapiFields.add("transactions");
 
     // a set of required properties/fields (JSON key names)
     openapiRequiredFields = new HashSet<String>();
@@ -435,6 +472,20 @@ public class PaymentBulkSendItem {
       PaymentBulkSendItemValidationStatus.validateJsonElement(jsonObj.get("validation_status"));
       if ((jsonObj.get("failed_reason") != null && !jsonObj.get("failed_reason").isJsonNull()) && !jsonObj.get("failed_reason").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `failed_reason` to be a primitive type in the JSON string but got `%s`", jsonObj.get("failed_reason").toString()));
+      }
+      if (jsonObj.get("transactions") != null && !jsonObj.get("transactions").isJsonNull()) {
+        JsonArray jsonArraytransactions = jsonObj.getAsJsonArray("transactions");
+        if (jsonArraytransactions != null) {
+          // ensure the json data is an array
+          if (!jsonObj.get("transactions").isJsonArray()) {
+            throw new IllegalArgumentException(String.format("Expected the field `transactions` to be an array in the JSON string but got `%s`", jsonObj.get("transactions").toString()));
+          }
+
+          // validate the optional field `transactions` (array)
+          for (int i = 0; i < jsonArraytransactions.size(); i++) {
+            PaymentTransaction.validateJsonElement(jsonArraytransactions.get(i));
+          };
+        }
       }
   }
 

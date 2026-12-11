@@ -22,7 +22,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 /**
- * The current validation status of the bulk send item. Possible values include: - &#x60;Pending&#x60;: The bulk send item has not yet been validated. - &#x60;Validated&#x60;: The bulk send item has passed validation and is ready to be processed. - &#x60;ValidationFailed&#x60;: The bulk send item has failed validation and cannot be processed. - &#x60;NotExecuted&#x60;: The bulk send item validation was not executed. 
+ * The current validation status of the bulk send item. Possible values include: - &#x60;Pending&#x60;: The bulk send item has not yet been validated. - &#x60;Validated&#x60;: The receiving address passed the pre-execution check. If the address has not been added to a [destination](https://www.cobo.com/payments/en/guides/destinations), it only needs to be valid. If it has been added to a destination, it must be valid and, if KYA screening ran when it was added, its risk level must be low or unscreened. This does not mean the transfer passed compliance checks: KYT screening of the transfer happens after the item is submitted for execution. The value stays &#x60;Validated&#x60; even if the item later fails; check &#x60;status&#x60; for the outcome. - &#x60;ValidationFailed&#x60;: The receiving address is invalid, or it has been added to a destination and its KYA risk level from that screening is medium or high. The bulk send item cannot be processed. - &#x60;NotExecuted&#x60;: The bulk send was rejected or revoked during approval, so the bulk send item was never validated. 
  */
 @JsonAdapter(PaymentBulkSendItemValidationStatus.Adapter.class)
 public enum PaymentBulkSendItemValidationStatus {
