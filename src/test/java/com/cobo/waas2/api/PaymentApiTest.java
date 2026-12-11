@@ -102,6 +102,7 @@ import com.cobo.waas2.model.PaymentEstimateFee201Response;
 import com.cobo.waas2.model.PaymentEstimateFeeRequest;
 import com.cobo.waas2.model.PaymentPayout;
 import com.cobo.waas2.model.PaymentPayoutDetail;
+import com.cobo.waas2.model.PaymentPayoutNotice;
 import com.cobo.waas2.model.PaymentUploadFileV2;
 import com.cobo.waas2.model.PaymentUploadedFile;
 import com.cobo.waas2.model.PspBalance;
@@ -729,6 +730,20 @@ public class PaymentApiTest {
     public void getPayoutByIdTest() throws ApiException {
         String payoutId = null;
         PaymentPayoutDetail response = api.getPayoutById(payoutId);
+        // TODO: test validations
+    }
+
+    /**
+     * Get payout notice URL
+     *
+     * This operation retrieves the notice URL of a specified payout. 
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void getPayoutNoticeByIdTest() throws ApiException {
+        String payoutId = null;
+        PaymentPayoutNotice response = api.getPayoutNoticeById(payoutId);
         // TODO: test validations
     }
 

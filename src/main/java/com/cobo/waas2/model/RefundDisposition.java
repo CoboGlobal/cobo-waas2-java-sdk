@@ -12,6 +12,7 @@
 package com.cobo.waas2.model;
 
 import java.util.Objects;
+import com.cobo.waas2.model.DispositionAutoFuel;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
@@ -74,6 +75,10 @@ public class RefundDisposition {
   public static final String SERIALIZED_NAME_DESCRIPTION = "description";
   @SerializedName(SERIALIZED_NAME_DESCRIPTION)
   private String description;
+
+  public static final String SERIALIZED_NAME_AUTO_FUEL = "auto_fuel";
+  @SerializedName(SERIALIZED_NAME_AUTO_FUEL)
+  private DispositionAutoFuel autoFuel;
 
   public RefundDisposition() {
   }
@@ -180,6 +185,25 @@ public class RefundDisposition {
     this.description = description;
   }
 
+
+  public RefundDisposition autoFuel(DispositionAutoFuel autoFuel) {
+    this.autoFuel = autoFuel;
+    return this;
+  }
+
+   /**
+   * Get autoFuel
+   * @return autoFuel
+  **/
+  @javax.annotation.Nullable
+  public DispositionAutoFuel getAutoFuel() {
+    return autoFuel;
+  }
+
+  public void setAutoFuel(DispositionAutoFuel autoFuel) {
+    this.autoFuel = autoFuel;
+  }
+
   /**
    * A container for additional, undeclared properties.
    * This is a holder for any undeclared properties as specified with
@@ -239,13 +263,14 @@ public class RefundDisposition {
         Objects.equals(this.destinationAddress, refundDisposition.destinationAddress) &&
         Objects.equals(this.dispositionAmount, refundDisposition.dispositionAmount) &&
         Objects.equals(this.categoryNames, refundDisposition.categoryNames) &&
-        Objects.equals(this.description, refundDisposition.description)&&
+        Objects.equals(this.description, refundDisposition.description) &&
+        Objects.equals(this.autoFuel, refundDisposition.autoFuel)&&
         Objects.equals(this.additionalProperties, refundDisposition.additionalProperties);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(transactionId, destinationAddress, dispositionAmount, categoryNames, description, additionalProperties);
+    return Objects.hash(transactionId, destinationAddress, dispositionAmount, categoryNames, description, autoFuel, additionalProperties);
   }
 
   @Override
@@ -257,6 +282,7 @@ public class RefundDisposition {
     sb.append("    dispositionAmount: ").append(toIndentedString(dispositionAmount)).append("\n");
     sb.append("    categoryNames: ").append(toIndentedString(categoryNames)).append("\n");
     sb.append("    description: ").append(toIndentedString(description)).append("\n");
+    sb.append("    autoFuel: ").append(toIndentedString(autoFuel)).append("\n");
     sb.append("    additionalProperties: ").append(toIndentedString(additionalProperties)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -285,6 +311,7 @@ public class RefundDisposition {
     openapiFields.add("disposition_amount");
     openapiFields.add("category_names");
     openapiFields.add("description");
+    openapiFields.add("auto_fuel");
 
     // a set of required properties/fields (JSON key names)
     openapiRequiredFields = new HashSet<String>();
@@ -328,6 +355,10 @@ public class RefundDisposition {
       }
       if ((jsonObj.get("description") != null && !jsonObj.get("description").isJsonNull()) && !jsonObj.get("description").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `description` to be a primitive type in the JSON string but got `%s`", jsonObj.get("description").toString()));
+      }
+      // validate the optional field `auto_fuel`
+      if (jsonObj.get("auto_fuel") != null && !jsonObj.get("auto_fuel").isJsonNull()) {
+        DispositionAutoFuel.validateJsonElement(jsonObj.get("auto_fuel"));
       }
   }
 

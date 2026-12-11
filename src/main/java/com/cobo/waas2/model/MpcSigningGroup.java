@@ -59,6 +59,7 @@ public class MpcSigningGroup {
   private String usedKeyShareHolderGroupId;
 
   public static final String SERIALIZED_NAME_USED_TSS_NODE_IDS = "used_tss_node_ids";
+  @Deprecated
   @SerializedName(SERIALIZED_NAME_USED_TSS_NODE_IDS)
   private List<String> usedTssNodeIds = new ArrayList<>();
 
@@ -84,6 +85,7 @@ public class MpcSigningGroup {
   }
 
 
+  @Deprecated
   public MpcSigningGroup usedTssNodeIds(List<String> usedTssNodeIds) {
     this.usedTssNodeIds = usedTssNodeIds;
     return this;
@@ -98,14 +100,17 @@ public class MpcSigningGroup {
   }
 
    /**
-   * The ID of the TSS Nodes that are required to participate in the signature.
+   * The ID of the TSS Nodes that are required to participate in the signature.  &lt;Note&gt;This field is deprecated. Any value you provide will be ignored and have no effect.&lt;/Note&gt; 
    * @return usedTssNodeIds
+   * @deprecated
   **/
+  @Deprecated
   @javax.annotation.Nullable
   public List<String> getUsedTssNodeIds() {
     return usedTssNodeIds;
   }
 
+  @Deprecated
   public void setUsedTssNodeIds(List<String> usedTssNodeIds) {
     this.usedTssNodeIds = usedTssNodeIds;
   }

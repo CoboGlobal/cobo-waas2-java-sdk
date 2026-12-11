@@ -11,6 +11,7 @@
 
 package com.cobo.waas2.model;
 
+import com.cobo.waas2.model.DispositionAutoFuel;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
@@ -76,6 +77,14 @@ public class RefundDispositionTest {
     @Test
     public void descriptionTest() {
         // TODO: test description
+    }
+
+    /**
+     * Test the property 'autoFuel'
+     */
+    @Test
+    public void autoFuelTest() {
+        // TODO: test autoFuel
     }
 
 }

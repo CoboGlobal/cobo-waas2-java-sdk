@@ -91,5 +91,9 @@
 
 * `TRXRECHARGE` (value: `"TrxRecharge"`)
 
+* `AUTOFUELINGBATCH` (value: `"AutoFuelingBatch"`)
+
+* `PAYMENTAUTOSWEEP` (value: `"PaymentAutoSweep"`)
+
 
 

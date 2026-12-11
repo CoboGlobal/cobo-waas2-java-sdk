@@ -50,7 +50,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.cobo.waas2</groupId>
   <artifactId>cobo-waas2</artifactId>
-  <version>1.47.0</version>
+  <version>1.48.0</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -66,7 +66,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.cobo.waas2:cobo-waas2:1.47.0"
+     implementation "com.cobo.waas2:cobo-waas2:1.48.0"
   }
 ```
 
@@ -94,7 +94,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-* `target/cobo-waas2-1.47.0.jar`
+* `target/cobo-waas2-1.48.0.jar`
 * `target/lib/*.jar`
 
 ## Getting Started
@@ -292,6 +292,7 @@ Class | Method | HTTP request | Description
 *PaymentApi* | [**getPaymentBankAccountBalance**](docs/PaymentApi.md#getPaymentBankAccountBalance) | **GET** /payments/balance/bank_accounts/{bank_account_id} | Get bank account balance
 *PaymentApi* | [**getPaymentOrderDetailById**](docs/PaymentApi.md#getPaymentOrderDetailById) | **GET** /payments/orders/{order_id} | Get pay-in order information
 *PaymentApi* | [**getPayoutById**](docs/PaymentApi.md#getPayoutById) | **GET** /payments/payouts/{payout_id} | Get payout information
+*PaymentApi* | [**getPayoutNoticeById**](docs/PaymentApi.md#getPayoutNoticeById) | **GET** /payments/payouts/{payout_id}/notice | Get payout notice URL
 *PaymentApi* | [**getPspBalance**](docs/PaymentApi.md#getPspBalance) | **GET** /payments/balance/psp | Get developer balance
 *PaymentApi* | [**getRefundDetailById**](docs/PaymentApi.md#getRefundDetailById) | **GET** /payments/refunds/{refund_id} | Get refund order information
 *PaymentApi* | [**getRefunds**](docs/PaymentApi.md#getRefunds) | **GET** /payments/refunds | List all refund orders
@@ -683,6 +684,7 @@ Class | Method | HTTP request | Description
  - [DestinationType](docs/DestinationType.md)
  - [DestinationWalletAddressDetail](docs/DestinationWalletAddressDetail.md)
  - [DestinationWalletType](docs/DestinationWalletType.md)
+ - [DispositionAutoFuel](docs/DispositionAutoFuel.md)
  - [DispositionEventData](docs/DispositionEventData.md)
  - [DispositionQueryResponse](docs/DispositionQueryResponse.md)
  - [DispositionResponse](docs/DispositionResponse.md)
@@ -958,6 +960,7 @@ Class | Method | HTTP request | Description
  - [PaymentPayoutDetail](docs/PaymentPayoutDetail.md)
  - [PaymentPayoutEvent](docs/PaymentPayoutEvent.md)
  - [PaymentPayoutItem](docs/PaymentPayoutItem.md)
+ - [PaymentPayoutNotice](docs/PaymentPayoutNotice.md)
  - [PaymentPayoutParam](docs/PaymentPayoutParam.md)
  - [PaymentPayoutRecipientInfo](docs/PaymentPayoutRecipientInfo.md)
  - [PaymentPayoutRequestedTarget](docs/PaymentPayoutRequestedTarget.md)

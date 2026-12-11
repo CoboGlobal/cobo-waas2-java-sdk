@@ -17,6 +17,7 @@
 |**status** | **PaymentBulkSendItemStatus** |  |  |
 |**validationStatus** | **PaymentBulkSendItemValidationStatus** |  |  |
 |**failedReason** | **String** | The reason why the bulk send item failed. |  [optional] |
+|**transactions** | [**List&lt;PaymentTransaction&gt;**](PaymentTransaction.md) | An array of transactions associated with this bulk send item. |  [optional] |
 |**bulkSendId** | **String** | The bulk send ID that this item belongs to. |  |
 |**requestId** | **String** | The request ID of the bulk send batch. |  [optional] |
 |**sourceAccount** | **String** | The source account ID of the bulk send batch. |  |

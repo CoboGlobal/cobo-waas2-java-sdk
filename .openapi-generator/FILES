@@ -220,6 +220,7 @@ docs/DestinationWalletAddressDetail.md
 docs/DestinationWalletType.md
 docs/DevelopersApi.md
 docs/DevelopersWebhooksApi.md
+docs/DispositionAutoFuel.md
 docs/DispositionEventData.md
 docs/DispositionQueryResponse.md
 docs/DispositionResponse.md
@@ -500,6 +501,7 @@ docs/PaymentPayoutBankAccountTarget.md
 docs/PaymentPayoutDetail.md
 docs/PaymentPayoutEvent.md
 docs/PaymentPayoutItem.md
+docs/PaymentPayoutNotice.md
 docs/PaymentPayoutParam.md
 docs/PaymentPayoutRecipientInfo.md
 docs/PaymentPayoutRequestedTarget.md
@@ -1189,6 +1191,7 @@ src/main/java/com/cobo/waas2/model/DestinationSource.java
 src/main/java/com/cobo/waas2/model/DestinationType.java
 src/main/java/com/cobo/waas2/model/DestinationWalletAddressDetail.java
 src/main/java/com/cobo/waas2/model/DestinationWalletType.java
+src/main/java/com/cobo/waas2/model/DispositionAutoFuel.java
 src/main/java/com/cobo/waas2/model/DispositionEventData.java
 src/main/java/com/cobo/waas2/model/DispositionQueryResponse.java
 src/main/java/com/cobo/waas2/model/DispositionResponse.java
@@ -1464,6 +1467,7 @@ src/main/java/com/cobo/waas2/model/PaymentPayoutBankAccountTarget.java
 src/main/java/com/cobo/waas2/model/PaymentPayoutDetail.java
 src/main/java/com/cobo/waas2/model/PaymentPayoutEvent.java
 src/main/java/com/cobo/waas2/model/PaymentPayoutItem.java
+src/main/java/com/cobo/waas2/model/PaymentPayoutNotice.java
 src/main/java/com/cobo/waas2/model/PaymentPayoutParam.java
 src/main/java/com/cobo/waas2/model/PaymentPayoutRecipientInfo.java
 src/main/java/com/cobo/waas2/model/PaymentPayoutRequestedTarget.java
@@ -2103,6 +2107,7 @@ src/test/java/com/cobo/waas2/model/DestinationTest.java
 src/test/java/com/cobo/waas2/model/DestinationTypeTest.java
 src/test/java/com/cobo/waas2/model/DestinationWalletAddressDetailTest.java
 src/test/java/com/cobo/waas2/model/DestinationWalletTypeTest.java
+src/test/java/com/cobo/waas2/model/DispositionAutoFuelTest.java
 src/test/java/com/cobo/waas2/model/DispositionEventDataTest.java
 src/test/java/com/cobo/waas2/model/DispositionQueryResponseTest.java
 src/test/java/com/cobo/waas2/model/DispositionResponseTest.java
@@ -2377,6 +2382,7 @@ src/test/java/com/cobo/waas2/model/PaymentPayoutBankAccountTargetTest.java
 src/test/java/com/cobo/waas2/model/PaymentPayoutDetailTest.java
 src/test/java/com/cobo/waas2/model/PaymentPayoutEventTest.java
 src/test/java/com/cobo/waas2/model/PaymentPayoutItemTest.java
+src/test/java/com/cobo/waas2/model/PaymentPayoutNoticeTest.java
 src/test/java/com/cobo/waas2/model/PaymentPayoutParamTest.java
 src/test/java/com/cobo/waas2/model/PaymentPayoutRecipientInfoTest.java
 src/test/java/com/cobo/waas2/model/PaymentPayoutRequestedTargetTest.java
